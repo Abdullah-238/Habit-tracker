@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Habit_tracker.Settings.SettingsPage"
+             xmlns:strings="clr-namespace:Habit_tracker.Strings"
+             Title="{x:Static strings:AppStrings.Settings}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+
+            <Frame  CornerRadius="15" HasShadow="True" Padding="15">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="{x:Static strings:AppStrings.Groups}" FontSize="18" FontAttributes="Bold" />
+                    <Button Text="{x:Static strings:AppStrings.Groups}" Clicked="OnGroupsClick"  CornerRadius="10"/>
+                    <Button Text="{x:Static strings:AppStrings.add_new_group}" Clicked="OnAddGroupClicked"  CornerRadius="10"/>
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame  CornerRadius="15" HasShadow="True" Padding="15">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="{x:Static strings:AppStrings.Golas}" FontSize="18" FontAttributes="Bold" />
+                    <Button Text="{x:Static strings:AppStrings.add_new_goal}" Clicked="onAddNewGoalsClicked"  CornerRadius="10"/>
+                    
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame  CornerRadius="15" HasShadow="True" Padding="15">
+                <VerticalStackLayout>
+                    <Label Text="{x:Static strings:AppStrings.Theme}" FontSize="18" FontAttributes="Bold" />
+
+                    <Picker x:Name="ThemePicker"
+                            SelectedIndex="1"
+                SelectedIndexChanged="ThemePicker_SelectedIndexChanged">
+                       
+                    </Picker>
+                </VerticalStackLayout>
+            </Frame>
+
+
+            <!-- Section: App Rating --><!--
+            <Frame BackgroundColor="White" CornerRadius="15" HasShadow="True" Padding="15">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Rate the App" FontSize="18" FontAttributes="Bold" TextColor="#333"/>
+                    <HorizontalStackLayout Spacing="5" HorizontalOptions="Center">
+                        <Image Source="star.png" WidthRequest="30"/>
+                        <Image Source="star.png" WidthRequest="30"/>
+                        <Image Source="star.png" WidthRequest="30"/>
+                        <Image Source="star.png" WidthRequest="30"/>
+                        <Image Source="star_outline.png" WidthRequest="30"/>
+                    </HorizontalStackLayout>
+                    <Button Text="Leave a Review" BackgroundColor="#FF9800" TextColor="White" CornerRadius="10" Clicked="OnReviewClicked"/>
+                </VerticalStackLayout>
+            </Frame>-->
+
+            <Label Text="App Version: 1.0.0" FontSize="14" HorizontalOptions="Center"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,479 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Habit tracker</name>
+    </assembly>
+    <members>
+        <member name="T:Habit_tracker.Strings.AppStrings">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.add_new_goal">
+            <summary>
+              Looks up a localized string similar to Add new goal.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.add_new_group">
+            <summary>
+              Looks up a localized string similar to Add new group.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.All">
+            <summary>
+              Looks up a localized string similar to All.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.ChooseYourGoalArea">
+            <summary>
+              Looks up a localized string similar to Choose your goal area.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Color">
+            <summary>
+              Looks up a localized string similar to Color.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Completed">
+            <summary>
+              Looks up a localized string similar to Completed.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Confirm">
+            <summary>
+              Looks up a localized string similar to Confirm.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.ConfirmDeleteMessage">
+            <summary>
+              Looks up a localized string similar to Are you sure you want to delete this habit?.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.ConfirmDeleteTitle">
+            <summary>
+              Looks up a localized string similar to Confirm.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Dark_Mode">
+            <summary>
+              Looks up a localized string similar to Dark mode.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.DarkMode">
+            <summary>
+              Looks up a localized string similar to Dark mode.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Dashboard">
+            <summary>
+              Looks up a localized string similar to Dashboard.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Deleted">
+            <summary>
+              Looks up a localized string similar to Deleted.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.DeleteFailed">
+            <summary>
+              Looks up a localized string similar to Delete failed.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.DeleteGroup">
+            <summary>
+              Looks up a localized string similar to Delete group.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.DeleteHabit">
+            <summary>
+              Looks up a localized string similar to Delete goal.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.DeleteHabitMessage">
+            <summary>
+              Looks up a localized string similar to Are you sure you want to delete this habit.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Description">
+            <summary>
+              Looks up a localized string similar to Description.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.EditGroup">
+            <summary>
+              Looks up a localized string similar to Edit group.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.EndDate">
+            <summary>
+              Looks up a localized string similar to End date.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.EndLabel">
+            <summary>
+              Looks up a localized string similar to End.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.EnterDescription">
+            <summary>
+              Looks up a localized string similar to Enter description.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.EnterGroupTitle">
+            <summary>
+              Looks up a localized string similar to Enter group title.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.EnterHabitName">
+            <summary>
+              Looks up a localized string similar to Enter goal name.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.EnterRingtone">
+            <summary>
+              Looks up a localized string similar to Enter ringtone.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Error">
+            <summary>
+              Looks up a localized string similar to Error.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Exception">
+            <summary>
+              Looks up a localized string similar to Exception.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Goals">
+            <summary>
+              Looks up a localized string similar to Goals.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Golas">
+            <summary>
+              Looks up a localized string similar to Golas.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Group">
+            <summary>
+              Looks up a localized string similar to Group.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.GroupColor">
+            <summary>
+              Looks up a localized string similar to Group color.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Groups">
+            <summary>
+              Looks up a localized string similar to Groups.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.GroupTitle">
+            <summary>
+              Looks up a localized string similar to Group title.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.HabitDeleted">
+            <summary>
+              Looks up a localized string similar to goal deleted.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.HabitDeletedMessage">
+            <summary>
+              Looks up a localized string similar to Habit deleted successfully.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.HabitDeletedTitle">
+            <summary>
+              Looks up a localized string similar to Deleted.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.HabitDeleteErrorMessage">
+            <summary>
+              Looks up a localized string similar to Failed to delete Habit.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.HabitDeleteErrorTitle">
+            <summary>
+              Looks up a localized string similar to Error.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.HabitName">
+            <summary>
+              Looks up a localized string similar to goal name.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.HabitsTitle">
+            <summary>
+              Looks up a localized string similar to goals.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.HabitsTrackerTitle">
+            <summary>
+              Looks up a localized string similar to goals tracker.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Light_Mode">
+            <summary>
+              Looks up a localized string similar to Light mode.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.LightMode">
+            <summary>
+              Looks up a localized string similar to Light mode.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.No">
+            <summary>
+              Looks up a localized string similar to No.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Ok">
+            <summary>
+              Looks up a localized string similar to Ok.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.OverallProgress">
+            <summary>
+              Looks up a localized string similar to Overall progress.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Reminder">
+            <summary>
+              Looks up a localized string similar to Reminder.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.ReminderTime">
+            <summary>
+              Looks up a localized string similar to Reminder time.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Ringtone">
+            <summary>
+              Looks up a localized string similar to Ringtone.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.SaveChanges">
+            <summary>
+              Looks up a localized string similar to Save changes.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.SaveHabit">
+            <summary>
+              Looks up a localized string similar to Save goal.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.SelectDate">
+            <summary>
+              Looks up a localized string similar to Select date.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Settings">
+            <summary>
+              Looks up a localized string similar to Settings.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.StartDate">
+            <summary>
+              Looks up a localized string similar to Start date.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.StartLabel">
+            <summary>
+              Looks up a localized string similar to Start:.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.System_Default">
+            <summary>
+              Looks up a localized string similar to Default.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Theme">
+            <summary>
+              Looks up a localized string similar to Theme.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Time">
+            <summary>
+              Looks up a localized string similar to Time.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Today">
+            <summary>
+              Looks up a localized string similar to Today.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.TotalGoals">
+            <summary>
+              Looks up a localized string similar to Total goals.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Update_goal">
+            <summary>
+              Looks up a localized string similar to Edit goal.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Update_group">
+            <summary>
+              Looks up a localized string similar to Edit group.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.UploadIcon">
+            <summary>
+              Looks up a localized string similar to Upload Icon.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Week">
+            <summary>
+              Looks up a localized string similar to This week.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Year">
+            <summary>
+              Looks up a localized string similar to This year.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.Yes">
+            <summary>
+              Looks up a localized string similar to Yes.
+            </summary>
+        </member>
+        <member name="P:Habit_tracker.Strings.AppStrings.You_dont_have_any_goal">
+            <summary>
+              Looks up a localized string similar to You dont have any goal today.
+            </summary>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Button.TextColorTo(Microsoft.Maui.Controls.Button,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_DatePicker.TextColorTo(Microsoft.Maui.Controls.DatePicker,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Editor.TextColorTo(Microsoft.Maui.Controls.Editor,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Entry.TextColorTo(Microsoft.Maui.Controls.Entry,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_InputView.TextColorTo(Microsoft.Maui.Controls.InputView,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Label.TextColorTo(Microsoft.Maui.Controls.Label,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Picker.TextColorTo(Microsoft.Maui.Controls.Picker,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_RadioButton.TextColorTo(Microsoft.Maui.Controls.RadioButton,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_SearchBar.TextColorTo(Microsoft.Maui.Controls.SearchBar,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_TimePicker.TextColorTo(Microsoft.Maui.Controls.TimePicker,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:Habit_tracker.Groups"
+             x:Class="Habit_tracker.Groups.EditGroup"
+             x:Name="GroupPage"
+             Title="Edit Group"
+             Loaded="GroupPage_Loaded"
+             xmlns:strings="clr-namespace:Habit_tracker.Strings"
+             Shell.TabBarIsVisible="False"
+             >
+
+    <ContentPage.BindingContext>
+        <vm:GroupsViewModel />
+    </ContentPage.BindingContext>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <!--<Label Text="{x:Static strings:AppStrings.EditGroup}"
+                    FontSize="24"
+                   x:Name="lbltitle"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />-->
+
+            <!-- صورة الأيقونة -->
+            <Frame HeightRequest="100" WidthRequest="100"
+                   Padding="0"
+                   HasShadow="True"
+                   CornerRadius="50"
+                   HorizontalOptions="Center" >
+                <Image Source="{Binding Group.Icon}"
+                       Aspect="Center"
+                       HeightRequest="100"
+                       WidthRequest="100"
+                       VerticalOptions="Center"
+                       HorizontalOptions="Center" />
+            </Frame>
+
+            <Button Text="{x:Static strings:AppStrings.UploadIcon}" 
+                    Command="{Binding UploadPhotoCommand}"
+                    BackgroundColor="#2196F3"
+                    TextColor="White"
+                    CornerRadius="12"
+                    HeightRequest="45"/>
+
+            <!-- البيانات داخل Frame -->
+            <Frame CornerRadius="15" Padding="15" HasShadow="True">
+                <VerticalStackLayout Spacing="15">
+
+                    <Label Text="{x:Static strings:AppStrings.GroupTitle}" FontAttributes="Bold" />
+                    <Entry Text="{Binding Group.Title}" Placeholder="{x:Static strings:AppStrings.EnterGroupTitle}"/>
+
+                    <Label Text="{x:Static strings:AppStrings.GroupColor}" FontAttributes="Bold" />
+
+                    <CollectionView ItemsSource="{Binding Colors}"
+                                    ItemsLayout="HorizontalList"
+                                    HeightRequest="60">
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate>
+                                <Frame CornerRadius="20" Padding="0" Margin="5"
+                                       BackgroundColor="{Binding .}"
+                                       HeightRequest="40" WidthRequest="40"
+                                       HasShadow="True">
+                                    <Frame.GestureRecognizers>
+                                        <TapGestureRecognizer 
+                                            Command="{Binding Path=BindingContext.SelectColorCommand, Source={x:Reference GroupPage}}"
+                                            CommandParameter="{Binding .}"   
+                                            />
+                                    </Frame.GestureRecognizers>
+                                </Frame>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+
+                    <Entry Text="{Binding Group.Color}" IsEnabled="False" />
+                    
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <VerticalStackLayout Spacing="8">
+                <Button Text="{x:Static strings:AppStrings.SaveChanges}"
+          Command="{Binding SaveCommand}"
+          FontAttributes="Bold"
+          CornerRadius="10"
+          HeightRequest="50" />
+
+                <Button Text="{x:Static strings:AppStrings.DeleteGroup}"
+                        x:Name="DeleteGroup"
+          Command="{Binding DeleteCommand}"
+                        CommandParameter="{Binding Group.GroupID}"
+          BackgroundColor="#F44336"
+          FontAttributes="Bold"
+          CornerRadius="10"
+          HeightRequest="50" />
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

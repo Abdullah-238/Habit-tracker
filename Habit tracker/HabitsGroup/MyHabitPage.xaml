@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:Habit_tracker.Habits"
+             xmlns:AppString="clr-namespace:Habit_tracker.Strings"
+             x:Class="Habit_tracker.HabitsGroup.MyHabitPage"
+             x:Name="HabitsPage"
+             Title="{x:Static AppString:AppStrings.HabitsTitle}"
+             Appearing="HabitsPage_Appearing" >
+
+
+    <ContentPage.Resources>
+        <Style TargetType="Button">
+            <Setter Property="BackgroundColor"
+                Value="White" />
+
+            <Setter Property="VisualStateManager.VisualStateGroups">
+                <VisualStateGroupList>
+                    <VisualStateGroup x:Name="CommonStates">
+                        <VisualState x:Name="Normal" />
+                        <VisualState x:Name="Disabled" />
+                        <VisualState x:Name="Pressed">
+                            <VisualState.Setters>
+                                <Setter 
+                                    Property="BackgroundColor"
+                                    Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup>
+                </VisualStateGroupList>
+            </Setter>
+        </Style>
+    </ContentPage.Resources>
+
+
+    <ContentPage.ToolbarItems >
+        <ToolbarItem Order="Primary" Text="{x:Static AppString:AppStrings.add_new_goal}"
+                     IconImageSource="add.svg" 
+                     Command="{Binding  AddHabitCommand }"
+                     ToolTipProperties.Text="{x:Static AppString:AppStrings.add_new_goal}"/>
+    </ContentPage.ToolbarItems>
+
+    <ContentPage.BindingContext>
+        <vm:HabitsViewModel />
+    </ContentPage.BindingContext>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="15" Spacing="8">
+
+
+           
+
+            <Label Text="{x:Static AppString:AppStrings.SelectDate}" />
+            <DatePicker Format="D"  Date="{Binding Date}" />
+
+            <CollectionView ItemsSource="{Binding Times}" HorizontalOptions="Fill"
+                            >
+                <CollectionView.ItemsLayout>
+                    <LinearItemsLayout ItemSpacing="12" Orientation="Horizontal"/>
+
+                </CollectionView.ItemsLayout>
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Button   Text="{Binding .}" BackgroundColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" 
+                                  Command="{Binding Path=BindingContext.SelectTimeCommand, Source={x:Reference HabitsPage}}"
+                                  CommandParameter="{Binding .}"  />
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+            <CollectionView ItemsSource="{Binding SelectedHabits}" x:Name="clvhabits" EmptyView="You dont have any goal" >
+                <CollectionView.ItemsLayout>
+                    <LinearItemsLayout ItemSpacing="8" Orientation="Vertical" />
+                </CollectionView.ItemsLayout>
+                
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+
+
+                        <SwipeView >
+                            <SwipeView.RightItems>
+                                <SwipeItems >
+                                    <SwipeItem
+                                     Text="{x:Static AppString:AppStrings.DeleteHabit}"
+                                     BackgroundColor="{AppThemeBinding Light={StaticResource Error}, Dark={StaticResource Error}}" 
+                                     IconImageSource="add.png"
+                                     Command="{Binding Path=BindingContext.DeleteCommand, Source={x:Reference HabitsPage}}"
+                                     CommandParameter="{Binding HabitID}" />
+                                    <SwipeItem
+                                     Text="{x:Static AppString:AppStrings.Completed}"
+                                     BackgroundColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" 
+                                     IconImageSource="check.png"
+                                     Command="{Binding Path=BindingContext.SetGoalActiveCommand, Source={x:Reference HabitsPage}}"
+                                     CommandParameter="{Binding HabitID}" />
+
+
+                                </SwipeItems>
+                            </SwipeView.RightItems>
+
+
+                            <Frame CornerRadius="15"
+                                  HasShadow="True"
+                                  BackgroundColor="{Binding Color}"
+                                  BorderColor="{DynamicResource SecondaryColor}">
+
+                                <VerticalStackLayout Spacing="6">
+
+                                    <Grid ColumnDefinitions="auto,*">
+                                        <Label Text="{Binding Name}"
+                                                FontAttributes="Bold"
+                                                FontSize="20" />
+
+                                        <Label 
+                                               Text="{Binding ReminderTime}" 
+                                               HorizontalOptions="End"
+                                               FontSize="Caption"
+                                               Grid.Column="1" />
+                                    </Grid>
+
+
+                                   
+
+                                    <Label Text="{Binding Description}"
+                                            FontSize="14"
+                                            LineBreakMode="TailTruncation"
+                                            MaxLines="2" />
+
+                                       
+
+                                    <Grid ColumnDefinitions="*,*">
+                                        <Label 
+                                         Text="{Binding StartDate, StringFormat='{}{0:MM/dd/yyyy}'}" 
+                                         FontSize="12" 
+                                         Grid.Column="0" />
+
+                                        <Label 
+                                            HorizontalOptions="End"
+                                            Text="{Binding EndDate, StringFormat='{}{0:MM/dd/yyyy}'}" 
+                                            FontSize="12" 
+                                            Grid.Column="1" />
+                                    </Grid>
+
+
+
+                                </VerticalStackLayout>
+
+                                <Frame.GestureRecognizers>
+                                    <TapGestureRecognizer 
+                                         Command="{Binding Path=BindingContext.OpenHabitCommand, Source={x:Reference HabitsPage}}"
+                                         CommandParameter="{Binding HabitID}" />
+                                </Frame.GestureRecognizers>
+
+                            </Frame>
+                                    
+                        </SwipeView>
+    
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Habit_tracker.Groups.GroupsPage"
+             xmlns:vm="clr-namespace:Habit_tracker.Groups"
+             xmlns:str="clr-namespace:Habit_tracker.Strings"
+             Title="{x:Static str:AppStrings.HabitsTrackerTitle}"
+             x:Name="HabitsTracker"
+             Loaded="HabitsTracker_Loaded"
+             Appearing="HabitsTracker_Appearing"
+             Shell.TabBarIsVisible="False">
+
+    <ContentPage.BindingContext>
+        <vm:GroupsViewModel />
+    </ContentPage.BindingContext>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <Label Text="{x:Static str:AppStrings.ChooseYourGoalArea}"
+                   FontAttributes="Bold"
+                   FontSize="Medium"/>
+
+            <CollectionView  ItemsSource="{Binding Groups}" >
+
+                <CollectionView.ItemsLayout>
+                    <GridItemsLayout Orientation="Vertical"  />
+                </CollectionView.ItemsLayout>
+                
+                
+
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+
+                        <SwipeView Threshold="100" >
+                            <SwipeView.RightItems>
+                                <SwipeItems Mode="Reveal">
+                                    
+                                    <SwipeItem
+                                     Text="Delete"
+                                     BackgroundColor="Red"
+                                     IconImageSource="add.png"
+                                     Command="{Binding Path=BindingContext.DeleteOutCommand, Source={x:Reference HabitsTracker}}"
+                                     CommandParameter="{Binding GroupID}" />
+                                </SwipeItems>
+                            </SwipeView.RightItems>
+
+                            <Frame Margin="5"
+                               Padding="10"
+                               CornerRadius="6"
+                               HeightRequest="60"
+                               BackgroundColor="{Binding Color}"
+                               HasShadow="True">
+                            <HorizontalStackLayout HorizontalOptions="Start" VerticalOptions="CenterAndExpand" Spacing="8">
+                                <Image Source="{Binding Icon}" HeightRequest="24" WidthRequest="24"/>
+                                <Label Text="{Binding Title}"
+                                       VerticalOptions="Center"
+                                       FontSize="Caption"
+                                       HorizontalOptions="Center"
+                                       TextColor="White"
+                                       FontAttributes="Bold"/>
+                            </HorizontalStackLayout>
+
+                            <Frame.GestureRecognizers>
+                                <TapGestureRecognizer 
+                                    Command="{Binding Path=BindingContext.OpenGroupCommand, Source={x:Reference HabitsTracker}}"
+                                    CommandParameter="{Binding .}"/>
+                            </Frame.GestureRecognizers>
+                        </Frame>
+                        </SwipeView>
+
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

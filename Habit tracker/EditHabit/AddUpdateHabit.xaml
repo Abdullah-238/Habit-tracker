@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:Habit_tracker.NewHabit"
+             xmlns:strings="clr-namespace:Habit_tracker.Strings"
+             x:Class="Habit_tracker.EditHabit.AddUpdateHabit"
+             x:Name="AddNewHabits"
+             Title="{x:Static strings:AppStrings.add_new_goal}"
+             Loaded="AddNewHabits_Loaded"
+             Shell.TabBarIsVisible="False">
+
+    <ContentPage.BindingContext>
+        <vm:AddNewViewModel />
+    </ContentPage.BindingContext>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Frame CornerRadius="15" Padding="15" HasShadow="True">
+                <VerticalStackLayout Spacing="15">
+                    <Label Text="{x:Static strings:AppStrings.HabitName}" FontAttributes="Bold" />
+                    <Entry Placeholder="{x:Static strings:AppStrings.EnterHabitName}" Text="{Binding habit.Name}" />
+
+                    <Label Text="{x:Static strings:AppStrings.Description}" FontAttributes="Bold" />
+                    <Editor Placeholder="{x:Static strings:AppStrings.EnterDescription}" HeightRequest="80" Text="{Binding habit.Description}" />
+
+                    <Label Text="{x:Static strings:AppStrings.Color}" FontAttributes="Bold" />
+                    <CollectionView ItemsSource="{Binding Colors}" SelectedItem="{Binding habit.Color}"
+                                    ItemsLayout="HorizontalList" HeightRequest="60">
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate>
+                                <Frame CornerRadius="20" Padding="0" Margin="5"
+                                       BackgroundColor="{Binding .}"
+                                       HeightRequest="40" WidthRequest="40"
+                                       HasShadow="True">
+                                    <Frame.GestureRecognizers>
+                                        <TapGestureRecognizer Command="{Binding Path=BindingContext.SelectColorCommand, Source={x:Reference AddNewHabits}}"
+                                                              CommandParameter="{Binding .}" />
+                                    </Frame.GestureRecognizers>
+                                </Frame>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+                    <!--<Entry Placeholder="#FF0000" Text="{Binding habit.Color}" IsEnabled="False" />-->
+
+                    <Label Text="{x:Static strings:AppStrings.Group}" FontAttributes="Bold" />
+                    <Picker ItemsSource="{Binding Groups}"
+                            ItemDisplayBinding="{Binding Title}"
+                            SelectedItem="{Binding SelectedGroup}" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame CornerRadius="15" Padding="15" HasShadow="True">
+                <VerticalStackLayout Spacing="15">
+
+                    <Grid  ColumnDefinitions="*,auto">
+                        <Label VerticalOptions="Center"  Text="{x:Static strings:AppStrings.Reminder}" FontAttributes="Bold" />
+                        <Switch Grid.Column="1"  HorizontalOptions="End"  IsToggled="{Binding HasReminder}"  />
+                    </Grid>
+                    
+                    <Label Text="{x:Static strings:AppStrings.Time}" FontAttributes="Bold" />
+                    <TimePicker Time="{Binding ReminderTime}"  />
+                    
+                    <Label Text="{x:Static strings:AppStrings.StartDate}" FontAttributes="Bold" />
+                    <DatePicker Date="{Binding StartDate}" />
+
+                    <Label Text="{x:Static strings:AppStrings.EndDate}" FontAttributes="Bold" />
+                    <DatePicker Date="{Binding EndDate}" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!--<Frame CornerRadius="15" Padding="15" HasShadow="True">
+                <VerticalStackLayout Spacing="15">
+                    <Label Text="{x:Static strings:AppStrings.Reminder}" FontAttributes="Bold" />
+                    <Switch IsToggled="{Binding HasReminder}" />
+
+                    --><!--<Label Text="{x:Static strings:AppStrings.Ringtone}" FontAttributes="Bold" />-->
+
+
+                    <!--<Picker ItemsSource="{Binding RingToneList}"
+                            IsEnabled="{Binding HasReminder}" 
+                             ItemDisplayBinding="{Binding .}"
+                             SelectedItem="{Binding SelectedRingTone}" />--><!--
+
+                </VerticalStackLayout>
+            </Frame>-->
+
+            <VerticalStackLayout Spacing="4">
+                <Button Text="{x:Static strings:AppStrings.SaveHabit}"
+         Command="{Binding SaveCommand}"
+         FontAttributes="Bold"
+         CornerRadius="10"
+         HeightRequest="50"
+         Margin="0,20,0,0" />
+
+                <Button Text="{x:Static strings:AppStrings.DeleteHabit}"
+                        BackgroundColor="{AppThemeBinding Light={StaticResource Error}, Dark={StaticResource Error}}"
+         x:Name="DeleteGoal"
+         Command="{Binding Path=BindingContext.DeleteCommand, Source={x:Reference AddNewHabits}}"
+         CommandParameter="{Binding habit.HabitID}"
+         CornerRadius="8"
+         HeightRequest="45" />
+            </VerticalStackLayout>
+
+            </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
